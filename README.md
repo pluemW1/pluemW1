@@ -45,7 +45,7 @@ Easy guitar chords for Thai and English songs, with no barre chords.
 
 **🐷 money-jot** · AI expense tracker · *in daily use*
 
-Pay as usual — the phone sends the bank slip, Claude reads it, the expense lands in Notion. No typing.
+Pay as usual: the phone sends the bank slip, Claude reads it, the expense lands in Notion. No typing.
 
 ```
 bank slip ─► iOS Shortcut ─► Cloudflare Worker ─► Claude reads ─► code decides ─► Notion + notification
