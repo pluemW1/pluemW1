@@ -7,6 +7,31 @@ I like building software people end up using an ERP module during an internship,
 
 ---
 
+#### Internship
+
+<table>
+<tr>
+<td valign="top">
+
+**🏢 ERP quotation module** · Softsquare 1999 · *May to July 2026*
+
+Quotation search for a company ERP, built full stack from the Angular page down to the SQL.
+
+```
+Angular page ─► resolver + service ─► .NET 8 controller ─► CQRS query handler ─► Dapper ─► PostgreSQL
+```
+
+- Built the quotation list & search end to end: CQRS query handler, controller, Angular component, service, resolver, lazy-loaded module
+- Replaced mock data with real Dapper queries, covered every filter in the spec, fixed dates shifted by timezone
+- Moved the team database to Neon so nobody needed the VPN, and kept the password file out of git
+- Merged a teammate's promotion module and tested the whole flow: save, request approval, approve or send back
+
+`.NET 8` `C#` `CQRS` `Dapper` `Angular` `PostgreSQL`
+
+</td>
+</tr>
+</table>
+
 #### Things I build and run myself
 
 <table>
@@ -65,7 +90,6 @@ bank slip ─► iOS Shortcut ─► Cloudflare Worker ─► Claude reads ─�
 
 | Project | What I did | Stack |
 |---|---|---|
-| **ERP quotation module** internship @ Softsquare 1999 (2026) | Built the quotation list & search end to end: CQRS query handler, controller, Angular module; replaced mock data with real Dapper queries | .NET 8 · Angular · PostgreSQL |
 | **[CURE Platform](https://chularealestate.com)** live since Oct 2026 | One of 13 devs. Wrote the Knowledge Hub API + pages, migrations and pytest tests; reviewed and merged PRs | Next.js 14 · FastAPI · PostgreSQL · Docker |
 | **CU Get Reg v2** Thinc. (2026) | Home page, mobile layouts, shared sidebar & markdown comment editor, TH/EN switch | Svelte |
 | **[GoGoRental](https://github.com/pluemW1/GoneGone_Rental_Application)** course project | Backend base code & data models, Playwright E2E + Jest tests, fixed CI/CD | Next.js · Express · MongoDB |
